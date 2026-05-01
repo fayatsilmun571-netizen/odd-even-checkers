@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>জোড় নাকি বিজোড়</title>
+</head>
+<body style="text-align:center; margin-top:100px; font-family:sans-serif;">
+
+<h1>সংখ্যা জোড় নাকি বিজোড়?</h1>
+
+<input type="number" id="num" placeholder="সংখ্যা লিখুন">
+<button onclick="check()">চেক করুন</button>
+
+<h2 id="result"></h2>
+
+<script>
+function check(){
+  let n = document.getElementById("num").value;
+
+  if(n === ""){
+    document.getElementById("result").innerText = "সংখ্যা দিন!";
+    return;
+  }
+
+  if(n % 2 == 0){
+    document.getElementById("result").innerText = "এটা জোড় সংখ্যা";
+  } else {
+    document.getElementById("result").innerText = "এটা বিজোড় সংখ্যা";
+  }
+}
+</script>
+
+</body>
+</html>
